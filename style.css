@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+.perfil {
+    display: flex;
+    align-items: center;
+    background-color: #1a9292;
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+}
+
+.fotoperfil {
+    width: 120px;
+    border-radius: 10px;
+    margin-right: 20px;
+}
+
+.bio h1 {
+    margin: 0;
+}
+
+.bio h2 {
+    margin: 5px 0;
+    font-size: 18px;
+}
+
+.info {
+    background-color: #6ed1d1;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 15px;
+}
+
+.sobremim {
+    background-color: #1a9292;
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+    margin-top: 15px;
+}
+
+h3 {
+    margin-top: 10px;
+}
